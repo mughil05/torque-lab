@@ -1,0 +1,7 @@
+{
+  "source_repository": "https://github.com/geoffmyers/car-performance-comparison.git",
+  "source_revision": "42013d81b4bde7bd508250f2491f096a829c3eb5",
+  "source_directory": "sources/car-performance-comparison",
+  "database_path": "sources/car-performance-comparison/public/data/car-performance-data.db",
+  "database_sha256": "b4d48ef54e6360eabffdef2dc6c164f88db707ff277af0aa398d06ef6b056985"
+}
