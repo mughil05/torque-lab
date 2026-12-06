@@ -1,0 +1,10 @@
+# Optional, isolated Phase 4 model comparison on the locally supported Python 3.12 arm64 stack.
+# Base numerical stack is pinned to the application's verified versions.
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.2
+joblib==1.4.2
+shap==0.46.0
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10

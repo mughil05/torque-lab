@@ -118,11 +118,15 @@ def main():
     parser.add_argument("--only", choices=("a", "b", "both"), default="both")
     args = parser.parse_args()
     if args.only in ("a", "both"):
-        if args.a.exists(): audit_a(args.a)
-        else: print(f"Dataset A unavailable: {args.a}")
+        if args.a.exists():
+            audit_a(args.a)
+        else:
+            print(f"Dataset A unavailable: {args.a}")
     if args.only in ("b", "both"):
-        if args.b.exists(): audit_b(args.b)
-        else: print(f"Dataset B unavailable: {args.b}")
+        if args.b.exists():
+            audit_b(args.b)
+        else:
+            print(f"Dataset B unavailable: {args.b}")
 
 
 if __name__ == "__main__":
